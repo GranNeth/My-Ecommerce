@@ -1,0 +1,78 @@
+.carousel-item img{
+    height: 800px;
+    object-fit: cover;
+}
+.flex-items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-around;
+}
+.flex-items-hor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: space-around;
+    align-content: center;
+}
+.card img{
+    height: 200px;
+    object-fit: cover;
+}
+.Logo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.div-design{
+    padding: 20px;
+    background-color: rgb(255, 231, 151);
+}
+.sec-design{
+    padding: 20px;
+    background-color: rgb(255, 212, 69);
+}
+.input-design{
+    background-color: rgb(255, 212, 69);
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    width: 800px;
+}
+.but-design{
+    background-color: rgb(248, 198, 33);
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid gold;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: rgb(255, 196, 0);
+    position: static;
+    bottom: 0;
+}
+.center-text{
+    text-align: center;
+}
+.text-space{
+    line-height: 10px;
+}
+.half-width{
+    width: 900px;
+}
+.card-title{
+    font-size: 40px;
+}
+.card-text{
+    font-size: 20px;
+}
+body{
+    background-color: rgb(255, 212, 69);
+    height: 100vh;
+    margin: 0;
+    min-height: 100vh;
+}
